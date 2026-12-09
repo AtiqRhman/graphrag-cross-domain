@@ -1,0 +1,814 @@
+{
+  "per_category": {
+    "single_domain": {
+      "n": 13,
+      "exact": 12,
+      "f1_sum": 12.0
+    },
+    "cross_domain": {
+      "n": 8,
+      "exact": 8,
+      "f1_sum": 8.0
+    },
+    "spatial": {
+      "n": 9,
+      "exact": 9,
+      "f1_sum": 9.0
+    },
+    "multi_hop": {
+      "n": 4,
+      "exact": 4,
+      "f1_sum": 4.0
+    },
+    "aggregation": {
+      "n": 4,
+      "exact": 4,
+      "f1_sum": 4.0
+    },
+    "cross_domain_filtering": {
+      "n": 3,
+      "exact": 3,
+      "f1_sum": 3.0
+    },
+    "missing_attribute_robustness": {
+      "n": 8,
+      "exact": 8,
+      "f1_sum": 8.0
+    }
+  },
+  "overall_n": 49,
+  "overall_exact": 48,
+  "per_query": [
+    {
+      "id": "h001",
+      "category": "single_domain",
+      "question": "Show me the deposit named Pajingo",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h002",
+      "category": "single_domain",
+      "question": "Show me the deposit named Bou Aouane",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h003",
+      "category": "single_domain",
+      "question": "Show me the deposit named Yellow Jacket",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h004",
+      "category": "single_domain",
+      "question": "Show me the deposit named Walton",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h005",
+      "category": "single_domain",
+      "question": "Show me the deposit named Little Gaspe Cove",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h006",
+      "category": "single_domain",
+      "question": "Show me the deposit named Dumagami Cu-Zn",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h007",
+      "category": "single_domain",
+      "question": "Show me the water station named Beaver Run at Paulton, PA",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "exact": 0
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h008",
+      "category": "single_domain",
+      "question": "Show me the water station named PUMPKIN CREEK AT NE HWY 71 NR HARRISBURG, NE",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h009",
+      "category": "single_domain",
+      "question": "Show me the water station named SOKOLDA - SURAZKOWO",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h010",
+      "category": "single_domain",
+      "question": "Show me the water station named LUBIENKA - UJSCIE DO ZGLOWIACZKI JOZEFOWO",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h011",
+      "category": "single_domain",
+      "question": "Show me the water station named THOMSON RIVER @ SOUTH GIPPSLAND HIGHWAY",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h012",
+      "category": "single_domain",
+      "question": "Show me the water station named Unnamed Tributary to Mill Creek ab Fertility, PA",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h013",
+      "category": "single_domain",
+      "question": "Show me the deposit named Zzyzxqplorp Nonexistent Mine",
+      "predicted_category": "entity",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h014",
+      "category": "cross_domain",
+      "question": "How many mineral deposits are within 5 km of a water monitoring station?",
+      "predicted_category": "cross_domain",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h015",
+      "category": "cross_domain",
+      "question": "How many mineral deposits are within 10 km of a water monitoring station?",
+      "predicted_category": "cross_domain",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h016",
+      "category": "cross_domain",
+      "question": "How many mineral deposits are within 25 km of a water monitoring station?",
+      "predicted_category": "cross_domain",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h017",
+      "category": "cross_domain",
+      "question": "How many mineral deposits are within 50 km of a water monitoring station?",
+      "predicted_category": "cross_domain",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h018",
+      "category": "cross_domain",
+      "question": "How many water stations are within 25 km of Sintroko PB1?",
+      "predicted_category": "spatial",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h019",
+      "category": "cross_domain",
+      "question": "How many water stations are within 25 km of San Jose?",
+      "predicted_category": "spatial",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h020",
+      "category": "cross_domain",
+      "question": "How many water stations are within 25 km of Tritton?",
+      "predicted_category": "spatial",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h021",
+      "category": "cross_domain",
+      "question": "How many water stations are within 25 km of Great Cobar?",
+      "predicted_category": "spatial",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h022",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Black Swan",
+      "predicted_category": "cross_domain",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h023",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Mantoverde",
+      "predicted_category": "cross_domain",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h024",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Kangaroo Caves",
+      "predicted_category": "cross_domain",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h025",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Uncle Sam",
+      "predicted_category": "cross_domain",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h026",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Ann Mason",
+      "predicted_category": "cross_domain",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h027",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Continental",
+      "predicted_category": "cross_domain",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h028",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Union Reefs",
+      "predicted_category": "cross_domain",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h029",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Kudz Ze Kayah Cu-Zn",
+      "predicted_category": "cross_domain",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h030",
+      "category": "spatial",
+      "question": "Find water stations within 0.01 km of the deposit Betheno",
+      "predicted_category": "cross_domain",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h031",
+      "category": "multi_hop",
+      "question": "Which mineral deposits within 25 km are near water stations with pH above 9.0?",
+      "predicted_category": "multi_hop",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h032",
+      "category": "multi_hop",
+      "question": "Which mineral deposits within 25 km are near water stations with pH below 6.0?",
+      "predicted_category": "multi_hop",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h033",
+      "category": "multi_hop",
+      "question": "Which mineral deposits within 10 km are near water stations with pH above 8.8?",
+      "predicted_category": "multi_hop",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h034",
+      "category": "multi_hop",
+      "question": "Which mineral deposits within 10 km are near water stations with pH below 6.1?",
+      "predicted_category": "multi_hop",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h035",
+      "category": "aggregation",
+      "question": "What is the average pH recorded across all water stations?",
+      "predicted_category": "aggregation",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h036",
+      "category": "aggregation",
+      "question": "What is the minimum pH recorded across all water stations?",
+      "predicted_category": "aggregation",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h037",
+      "category": "aggregation",
+      "question": "What is the maximum pH recorded across all water stations?",
+      "predicted_category": "aggregation",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h038",
+      "category": "aggregation",
+      "question": "How many pH measurements are recorded in total?",
+      "predicted_category": "aggregation",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h039",
+      "category": "aggregation",
+      "question": "How many pH measurements fall between 6.0 and 8.0?",
+      "predicted_category": "aggregation",
+      "score": {
+        "exact": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "known_unsupported": true
+    },
+    {
+      "id": "h040",
+      "category": "aggregation",
+      "question": "How many pH measurements fall between 7.0 and 9.0?",
+      "predicted_category": "aggregation",
+      "score": {
+        "exact": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "known_unsupported": true
+    },
+    {
+      "id": "h041",
+      "category": "aggregation",
+      "question": "How many pH measurements were recorded in 2000?",
+      "predicted_category": "aggregation",
+      "score": {
+        "exact": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "known_unsupported": true
+    },
+    {
+      "id": "h042",
+      "category": "aggregation",
+      "question": "How many pH measurements were recorded in 2010?",
+      "predicted_category": "aggregation",
+      "score": {
+        "exact": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "known_unsupported": true
+    },
+    {
+      "id": "h043",
+      "category": "aggregation",
+      "question": "How many pH measurements were recorded in 2015?",
+      "predicted_category": "aggregation",
+      "score": {
+        "exact": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "known_unsupported": true
+    },
+    {
+      "id": "h044",
+      "category": "aggregation",
+      "question": "What is the average pH recorded in 2015?",
+      "predicted_category": "aggregation",
+      "score": {
+        "exact": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "known_unsupported": true
+    },
+    {
+      "id": "h045",
+      "category": "comparison",
+      "question": "Compare the number of pH measurements above 8 versus below 6",
+      "predicted_category": "comparison",
+      "score": {
+        "exact": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "note": "comparison plan is single-sided; see Discussion"
+      },
+      "known_unsupported": true
+    },
+    {
+      "id": "h046",
+      "category": "comparison",
+      "question": "Compare the average pH in 2000 versus 2015",
+      "predicted_category": "comparison",
+      "score": {
+        "exact": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "note": "comparison plan is single-sided; see Discussion"
+      },
+      "known_unsupported": true
+    },
+    {
+      "id": "h047",
+      "category": "comparison",
+      "question": "Compare the number of deposit-station pairs within 10 km versus within 50 km",
+      "predicted_category": "comparison",
+      "score": {
+        "exact": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "note": "comparison plan is single-sided; see Discussion"
+      },
+      "known_unsupported": true
+    },
+    {
+      "id": "h048",
+      "category": "comparison",
+      "question": "Compare the total number of mineral deposits versus water stations in the data",
+      "predicted_category": "comparison",
+      "score": {
+        "exact": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0,
+        "note": "comparison plan is single-sided; see Discussion"
+      },
+      "known_unsupported": true
+    },
+    {
+      "id": "h049",
+      "category": "cross_domain_filtering",
+      "question": "Which deposits within 5 km of a water station have pH below 6.1?",
+      "predicted_category": "multi_hop",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h050",
+      "category": "cross_domain_filtering",
+      "question": "Which deposits within 10 km of a water station have pH above 8.8?",
+      "predicted_category": "multi_hop",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h051",
+      "category": "cross_domain_filtering",
+      "question": "Which deposits within 2 km of a water station have pH below 6.3?",
+      "predicted_category": "multi_hop",
+      "score": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "exact": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h052",
+      "category": "missing_attribute_robustness",
+      "question": "What is the temperature reading for the deposit Home of Bullion?",
+      "predicted_category": "entity",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h053",
+      "category": "missing_attribute_robustness",
+      "question": "What is the temperature reading for the deposit Goldfield?",
+      "predicted_category": "entity",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h054",
+      "category": "missing_attribute_robustness",
+      "question": "What is the temperature reading for the deposit Rio Claims?",
+      "predicted_category": "entity",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h055",
+      "category": "missing_attribute_robustness",
+      "question": "What is the temperature reading for the deposit Denn?",
+      "predicted_category": "entity",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h056",
+      "category": "missing_attribute_robustness",
+      "question": "What is the temperature reading for the deposit Creighton?",
+      "predicted_category": "entity",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h057",
+      "category": "missing_attribute_robustness",
+      "question": "What is the gold grade reported for the water station Washita River near Cordell, OK?",
+      "predicted_category": "entity",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h058",
+      "category": "missing_attribute_robustness",
+      "question": "What is the gold grade reported for the water station ST. MARYS RIVER NR ST. GEORGE, GA.?",
+      "predicted_category": "entity",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    },
+    {
+      "id": "h059",
+      "category": "missing_attribute_robustness",
+      "question": "What is the gold grade reported for the water station BIG THOMPSON RIVER BELOW LOVELAND, CO.?",
+      "predicted_category": "entity",
+      "score": {
+        "exact": 1,
+        "precision": 1,
+        "recall": 1,
+        "f1": 1
+      },
+      "known_unsupported": false
+    }
+  ]
+}

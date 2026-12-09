@@ -1,0 +1,66 @@
+[
+  {
+    "id": "h013",
+    "question": "Show me the deposit named Zzyzxqplorp Nonexistent Mine",
+    "n_rows": 0,
+    "gold_n_entities": 0,
+    "answer": "No matching deposit was found in the provided graph evidence.",
+    "abstained_anyway": true
+  },
+  {
+    "id": "h022",
+    "question": "Find water stations within 50 km of the deposit Black Swan",
+    "n_rows": 0,
+    "gold_n_entities": 0,
+    "answer": "The provided evidence does not identify any water stations within 50 km of the Black Swan deposit.",
+    "abstained_anyway": false
+  },
+  {
+    "id": "h023",
+    "question": "Find water stations within 50 km of the deposit Mantoverde",
+    "n_rows": 0,
+    "gold_n_entities": 0,
+    "answer": "The provided graph evidence does not identify any water stations within 50 km of the Mantoverde deposit.",
+    "abstained_anyway": false
+  },
+  {
+    "id": "h024",
+    "question": "Find water stations within 50 km of the deposit Kangaroo Caves",
+    "n_rows": 0,
+    "gold_n_entities": 0,
+    "answer": "The provided graph evidence does not identify any water stations within 50 km of the Kangaroo Caves deposit. It is insufficient to determine whether any exist.",
+    "abstained_anyway": true
+  },
+  {
+    "id": "h026",
+    "question": "Find water stations within 50 km of the deposit Ann Mason",
+    "n_rows": 0,
+    "gold_n_entities": 93,
+    "answer": "The provided graph evidence does not identify any water stations within 50 km of the Ann Mason deposit. It is insufficient to determine whether any exist.",
+    "abstained_anyway": true
+  },
+  {
+    "id": "h028",
+    "question": "Find water stations within 50 km of the deposit Union Reefs",
+    "n_rows": 0,
+    "gold_n_entities": 0,
+    "answer": "The provided graph evidence does not identify any water stations within 50 km of the Union Reefs deposit. It is insufficient to determine whether any exist.",
+    "abstained_anyway": true
+  },
+  {
+    "id": "h029",
+    "question": "Find water stations within 50 km of the deposit Kudz Ze Kayah Cu-Zn",
+    "n_rows": 0,
+    "gold_n_entities": 0,
+    "answer": "The provided graph evidence does not identify any water stations within 50 km of the Kudz Ze Kayah Cu-Zn deposit.",
+    "abstained_anyway": false
+  },
+  {
+    "id": "h030",
+    "question": "Find water stations within 0.01 km of the deposit Betheno",
+    "n_rows": 0,
+    "gold_n_entities": 0,
+    "answer": "The graph evidence does not identify any water stations within 0.01 km of the Betheno deposit.",
+    "abstained_anyway": true
+  }
+]

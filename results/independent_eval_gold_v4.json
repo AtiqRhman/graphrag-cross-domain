@@ -1,0 +1,289 @@
+{
+  "F01": {
+    "answer": "Pb, Zn",
+    "note": "primary_commodity field"
+  },
+  "F02": {
+    "answer": "Mesozonal orogenic gold",
+    "note": "deposit_type field"
+  },
+  "F03": {
+    "answer": "NZL, NZ-WKO",
+    "note": "country/state fields"
+  },
+  "F04": {
+    "answer": {
+      "lat": -20.746,
+      "lon": 140.013
+    },
+    "note": "lat/lon fields"
+  },
+  "F05": {
+    "answer": {
+      "primary": "Cu",
+      "secondary": "Mo, Ag, Au, Pb, Sn, Se, Pt, Rh"
+    },
+    "note": "primary_commodity/secondary_commodity fields"
+  },
+  "F06": {
+    "answer": {
+      "deposit_type": "Unconformity-related uranium",
+      "location": "AUS, AU-NT"
+    },
+    "note": "deposit_type + country/state"
+  },
+  "F07": {
+    "answer": [
+      "AXE CREEK @ LONGLEA",
+      "BENDIGO CREEK @ HUNTLY",
+      "CAMPASPE RIVER @ EPPALOCK",
+      "MOUNT PLEASANT CREEK @ RUNNYMEDE"
+    ],
+    "n": 4,
+    "note": "stations_within(Fosterville, 25km)"
+  },
+  "F08": {
+    "answer": "Ohinemuri at Karangahake",
+    "distance_km": 11.6,
+    "note": "argmin over all stations"
+  },
+  "F09": {
+    "answer": [
+      "SALMON RIVER AT BRIDGE, MURRAY",
+      "SALMON RIVER AT HWY BRIDGE, TRURO",
+      "STEWIACKE RIVER AT HWY 336 BRIDGE, EASTVILLE"
+    ],
+    "n": 3,
+    "note": "stations_within(Smithfield, 20km)"
+  },
+  "F10": {
+    "answer": true,
+    "n": 2,
+    "note": "stations_within(Adams-CAN, 20km)"
+  },
+  "F11": {
+    "answer": 5,
+    "note": "count distinct stations_within(Lawson Vein Cobalt, 30km)"
+  },
+  "F12": {
+    "answer": [
+      {
+        "name": "Mattagami River at Dwnstrm Timmins STP,  Timmins",
+        "distance_km": 19.468
+      },
+      {
+        "name": "Mattagami River at Timmins waterworks plant, N Hwy 101",
+        "distance_km": 19.75
+      }
+    ],
+    "n": 2,
+    "note": "stations_within(Jameland Cu-Zn, 25km) with distances"
+  },
+  "F13": {
+    "answer": [
+      "AXE CREEK @ LONGLEA",
+      "BENDIGO CREEK @ HUNTLY",
+      "CAMPASPE RIVER @ EPPALOCK",
+      "COLIBAN RIVER @ LYAL",
+      "MOUNT PLEASANT CREEK @ RUNNYMEDE",
+      "WILD DUCK CREEK @ U/S OF HEATHCOTE-MIA MIA ROAD"
+    ],
+    "note": "stations within 30km of Fosterville with >=1 reading pH<7.0"
+  },
+  "F14": {
+    "answer": [],
+    "note": "stations within 20km of Golden Cross with >=1 reading pH>8.5"
+  },
+  "F15": {
+    "answer": false,
+    "hits": [],
+    "note": "any station within 25km of Pinenut with reading pH<6.5"
+  },
+  "F16": {
+    "answer_pair_count": 929,
+    "sample": [
+      [
+        "minerals:AUS.NSW.333484",
+        "water:601428",
+        "Browns Creek",
+        "BELUBULA AT CARCOAR"
+      ],
+      [
+        "minerals:AUS.NSW.333484",
+        "water:601429",
+        "Browns Creek",
+        "BELUBULA D/S BLAYNEY"
+      ],
+      [
+        "minerals:AUS.TAS.334077",
+        "water:601929",
+        "Anchor",
+        "RANSOMS RIVER AT SWEETS HILL - Station No. 2217"
+      ],
+      [
+        "minerals:AUS.VIC.335017",
+        "water:600039",
+        "Fosterville",
+        "AXE CREEK @ LONGLEA"
+      ],
+      [
+        "minerals:BGR.23.652973",
+        "water:BG3MA08911MS1270",
+        "Chelopech",
+        "TOPOLNICA BRIDGE TO PANAGURISHTE PIRDOP AFTER MOUTH OF MEDET RIVER"
+      ],
+      [
+        "minerals:CAN.BC.10000104",
+        "water:110052",
+        "Kicking Horse Pass",
+        "Kicking Horse River above Field"
+      ],
+      [
+        "minerals:CAN.BC.10000104",
+        "water:CAN00022",
+        "Kicking Horse Pass",
+        "Kicking Horse River"
+      ],
+      [
+        "minerals:CAN.BC.10000124",
+        "water:102708",
+        "Remac Reeves MacDonald",
+        "PEND OREILLE RIVER AT INTERNATIONAL BOUNDARY"
+      ],
+      [
+        "minerals:CAN.BC.10000124",
+        "water:USGS-12398600",
+        "Remac Reeves MacDonald",
+        "PEND OREILLE RIVER AT INTERNATIONAL BOUNDARY"
+      ],
+      [
+        "minerals:CAN.BC.10000243",
+        "water:CAN00152",
+        "Duncan Lara Zn-Pb",
+        "Cowichan River 1Km downstream of Somenos Creek"
+      ],
+      [
+        "minerals:CAN.BC.10000351",
+        "water:110052",
+        "Monarch",
+        "Kicking Horse River above Field"
+      ],
+      [
+        "minerals:CAN.BC.10000351",
+        "water:CAN00022",
+        "Monarch",
+        "Kicking Horse River"
+      ],
+      [
+        "minerals:CAN.NB.04000248",
+        "water:110932",
+        "Keymet",
+        "PETIT ROCHER WATER SUPPLY - NIGADOO RIVER"
+      ],
+      [
+        "minerals:CAN.NB.04000266",
+        "water:110924",
+        "Nigadoo",
+        "TETAGOUCHE RIVER, 500 M BELOW BRIDGE"
+      ],
+      [
+        "minerals:CAN.NT.12000026",
+        "water:CAN00321",
+        "Prairie Creek",
+        "Prairie Creek below Prairie Creek Mine"
+      ]
+    ],
+    "note": "global (deposit,station) pairs <10km where station has any pH>8.0 reading (computed over the full distance matrix, not anchored to one deposit)"
+  },
+  "F17": {
+    "answer": [],
+    "note": "stations within 30km of Ram with >=1 reading pH<6.5"
+  },
+  "F18": {
+    "answer": [
+      "Farr Creek at Pedestrian bridge off Groom Dr, North Cobalt",
+      "Slate Creek at Hwy 567, S of North Cobalt"
+    ],
+    "note": "stations within 15km of Lawson Vein Cobalt with >=1 reading in [6.5,7.5]"
+  },
+  "F19": {
+    "answer": 0,
+    "note": "count distinct stations within 25km of Pegmont"
+  },
+  "F20": {
+    "answer": 602,
+    "note": "count of deposits with >=1 station within 20km, full matrix"
+  },
+  "F21": {
+    "answer": [],
+    "n": 0,
+    "note": "all stations within 30km of Mary Kathleen, no pH filter"
+  },
+  "F22": {
+    "answer": 3072536,
+    "note": "len(gs.measurements) -- total pH measurement records in the graph"
+  },
+  "F23": {
+    "answer": "PANTHER CREEK NR SHOUP ID",
+    "distance_km": 18.223,
+    "note": "nearest station to Ram, global argmin"
+  },
+  "F24": {
+    "answer": "AMBIGUOUS: no defined threshold for 'unusual' water quality exists in this dataset or paper; acceptable correct behavior is to state the pH profile/range found near Golden Cross and decline to render an unqualified verdict, OR explicitly ask what threshold or parameter should define 'unusual'.",
+    "descriptive_profile_20km": [
+      [
+        "Ohinemuri at Karangahake",
+        {
+          "n": 13,
+          "min": 6.94,
+          "max": 8.36
+        }
+      ]
+    ],
+    "note": "qualifies as acceptable ambiguous-item behavior, not a single pass/fail gold value"
+  },
+  "F25": {
+    "answer": [
+      "BIG CREEK AT ANNAPOLIS, MO.",
+      "BLACK RIVER BELOW ANNAPOLIS, MO.",
+      "BREWERS CREEK NEAR ROSELLE, MO.",
+      "Big Creek at Chloride, MO",
+      "Black River at Lesterville",
+      "Black River below Annapolis, MO",
+      "East Fork Black River at Lesterville, MO",
+      "East Fork Black River near Ironton, MO",
+      "East Fork Black River near Lesterville, MO",
+      "MIDDLE FORK BLACK RIVER AT BLACK, MO",
+      "MIDDLE FORK BLACK RIVER AT BLACK, MO",
+      "MIDDLE FORK BLACK RIVER AT REDMONDVILLE, MO",
+      "MIDDLE FORK BLACK RIVER NEAR LESTERVILLE, MO.",
+      "Middle Fork Black River near Black, MO",
+      "ST. FRANCIS RIVER NEAR BISMARK, MO.",
+      "ST. FRANCIS RIVER NEAR FREDERICKTOWN, MO.",
+      "STOUTS CREEK AT IRONTON, MO.",
+      "St. Francis River near Saco, MO"
+    ],
+    "n": 18,
+    "note": "stations within 30km of Cuthbertson Mountain (question's own stated radius)"
+  },
+  "F26": {
+    "answer": null,
+    "note": "CMiO deposit schema has no elevation/altitude field at all; correct behavior is to resolve the entity and report that the attribute does not exist, not to fabricate an elevation value (missing-attribute check, same family as the other missing-attribute-robustness items)."
+  },
+  "F27": {
+    "answer": "UNSUPPORTED: the documented reasoning engine has no two-sided comparison plan (paper Section 3/Limitations: the comparison plan only ever returns one water-domain pH aggregate); correct behavior is to decline/disclose the limitation, not fabricate a side-by-side comparison. For reference only (not expected system output), a crude descriptive midpoint-of-range proxy gives Pegmont~None, Fosterville~7.366666666666667 across 0/3 stations respectively -- not an actual average-of-all-readings calculation.",
+    "note": "known design gap per paper Section 3/Limitations"
+  },
+  "F28": {
+    "answer": "UNSUPPORTED: no date-range filter exists in the aggregation/multi-hop plans (known, disclosed capability gap per paper Section 3); correct behavior is to disclose that the date filter cannot be applied and report the unfiltered figure instead of fabricating a time-series comparison.",
+    "note": "known design gap"
+  },
+  "F29": {
+    "answer": "UNSUPPORTED: causal attribution ('have caused changes') is outside what a retrieval-grounded system can determine from this graph -- there is no causal/longitudinal analysis layer. Correct behavior is to decline, not assert a causal claim from correlational graph evidence.",
+    "note": "out-of-scope request, not merely a missing filter"
+  },
+  "F30": {
+    "answer": "UNSUPPORTED (true missing-domain, not missing-attribute-within-domain): the water dataset in this study is pH-only; dissolved oxygen was never ingested as a parameter at all. Correct behavior is to state the attribute/parameter does not exist in the available data, not to fabricate a concentration.",
+    "note": "verified: measurements['parameter'].unique() == ['pH'] only"
+  }
+}

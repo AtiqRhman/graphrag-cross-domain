@@ -1,0 +1,1184 @@
+{
+  "per_category": {
+    "single_domain": {
+      "n": 29,
+      "score_sum": 26.0,
+      "exact": 26
+    },
+    "cross_domain": {
+      "n": 11,
+      "score_sum": 11.0,
+      "exact": 11
+    },
+    "spatial": {
+      "n": 15,
+      "score_sum": 15.0,
+      "exact": 15
+    },
+    "multi_hop": {
+      "n": 4,
+      "score_sum": 4.0,
+      "exact": 4
+    },
+    "aggregation": {
+      "n": 4,
+      "score_sum": 4.0,
+      "exact": 4
+    },
+    "cross_domain_filtering": {
+      "n": 3,
+      "score_sum": 3.0,
+      "exact": 3
+    },
+    "missing_attribute_robustness": {
+      "n": 8,
+      "score_sum": 8.0,
+      "exact": 8
+    },
+    "spatial_naturalistic": {
+      "n": 5,
+      "score_sum": 3.0,
+      "exact": 3
+    },
+    "cross_domain_filtering_naturalistic": {
+      "n": 5,
+      "score_sum": 4.0,
+      "exact": 4
+    },
+    "aggregation_naturalistic": {
+      "n": 7,
+      "score_sum": 7.0,
+      "exact": 7
+    },
+    "single_domain_naturalistic": {
+      "n": 6,
+      "score_sum": 6.0,
+      "exact": 6
+    },
+    "single_domain_adversarial": {
+      "n": 5,
+      "score_sum": 2.0,
+      "exact": 2
+    },
+    "compound_naturalistic": {
+      "n": 2,
+      "score_sum": 0.5,
+      "exact": 0
+    },
+    "missing_attribute_naturalistic": {
+      "n": 8,
+      "score_sum": 8.0,
+      "exact": 8
+    }
+  },
+  "overall_n": 112,
+  "overall_exact": 101,
+  "overall_score": 101.5,
+  "failure_taxonomy": {
+    "entity-resolution-miss (other)": 1,
+    "distance-phrase-not-recognized (parser falls back to 10km default)": 2,
+    "name-collision / top-N-limit (disclosed, Section sec:evaldesign)": 4,
+    "no-fuzzy-matching (typo defeats exact/substring lookup)": 2,
+    "compound-question-only-one-part-addressed": 2
+  },
+  "per_query": [
+    {
+      "id": "h001",
+      "category": "single_domain",
+      "question": "Show me the deposit named Pajingo",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h002",
+      "category": "single_domain",
+      "question": "Show me the deposit named Bou Aouane",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h003",
+      "category": "single_domain",
+      "question": "Show me the deposit named Yellow Jacket",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h004",
+      "category": "single_domain",
+      "question": "Show me the deposit named Walton",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h005",
+      "category": "single_domain",
+      "question": "Show me the deposit named Little Gaspe Cove",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h006",
+      "category": "single_domain",
+      "question": "Show me the deposit named Dumagami Cu-Zn",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h007",
+      "category": "single_domain",
+      "question": "Show me the water station named Beaver Run at Paulton, PA",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h008",
+      "category": "single_domain",
+      "question": "Show me the water station named PUMPKIN CREEK AT NE HWY 71 NR HARRISBURG, NE",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h009",
+      "category": "single_domain",
+      "question": "Show me the water station named SOKOLDA - SURAZKOWO",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h010",
+      "category": "single_domain",
+      "question": "Show me the water station named LUBIENKA - UJSCIE DO ZGLOWIACZKI JOZEFOWO",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h011",
+      "category": "single_domain",
+      "question": "Show me the water station named THOMSON RIVER @ SOUTH GIPPSLAND HIGHWAY",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h012",
+      "category": "single_domain",
+      "question": "Show me the water station named Unnamed Tributary to Mill Creek ab Fertility, PA",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h013",
+      "category": "single_domain",
+      "question": "Show me the deposit named Zzyzxqplorp Nonexistent Mine",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "deliberately invalid/no-match"
+    },
+    {
+      "id": "h014",
+      "category": "cross_domain",
+      "question": "How many mineral deposits are within 5 km of a water monitoring station?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h015",
+      "category": "cross_domain",
+      "question": "How many mineral deposits are within 10 km of a water monitoring station?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h016",
+      "category": "cross_domain",
+      "question": "How many mineral deposits are within 25 km of a water monitoring station?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h017",
+      "category": "cross_domain",
+      "question": "How many mineral deposits are within 50 km of a water monitoring station?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h018",
+      "category": "cross_domain",
+      "question": "How many water stations are within 25 km of Sintroko PB1?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h019",
+      "category": "cross_domain",
+      "question": "How many water stations are within 25 km of San Jose?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h020",
+      "category": "cross_domain",
+      "question": "How many water stations are within 25 km of Tritton?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h021",
+      "category": "cross_domain",
+      "question": "How many water stations are within 25 km of Great Cobar?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h022",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Black Swan",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h023",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Mantoverde",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h024",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Kangaroo Caves",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h025",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Uncle Sam",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h026",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Ann Mason",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h027",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Continental",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h028",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Union Reefs",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h029",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Kudz Ze Kayah Cu-Zn",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h030",
+      "category": "spatial",
+      "question": "Find water stations within 0.01 km of the deposit Betheno",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "near-zero threshold, likely empty -- tests correct abstention"
+    },
+    {
+      "id": "h031",
+      "category": "multi_hop",
+      "question": "Which mineral deposits within 25 km are near water stations with pH above 9.0?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "true gold set size 316 (kept small/tight deliberately -- see module docstring)"
+    },
+    {
+      "id": "h032",
+      "category": "multi_hop",
+      "question": "Which mineral deposits within 25 km are near water stations with pH below 6.0?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "true gold set size 333 (kept small/tight deliberately -- see module docstring)"
+    },
+    {
+      "id": "h033",
+      "category": "multi_hop",
+      "question": "Which mineral deposits within 10 km are near water stations with pH above 8.8?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "true gold set size 127 (kept small/tight deliberately -- see module docstring)"
+    },
+    {
+      "id": "h034",
+      "category": "multi_hop",
+      "question": "Which mineral deposits within 10 km are near water stations with pH below 6.1?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "true gold set size 163 (kept small/tight deliberately -- see module docstring)"
+    },
+    {
+      "id": "h035",
+      "category": "aggregation",
+      "question": "What is the average pH recorded across all water stations?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h036",
+      "category": "aggregation",
+      "question": "What is the minimum pH recorded across all water stations?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h037",
+      "category": "aggregation",
+      "question": "What is the maximum pH recorded across all water stations?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h038",
+      "category": "aggregation",
+      "question": "How many pH measurements are recorded in total?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h039",
+      "category": "aggregation",
+      "question": "How many pH measurements fall between 6.0 and 8.0?",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": true,
+      "note": "KNOWN GAP: the aggregation plan has no value-range filter and always returns the global count/avg/min/max"
+    },
+    {
+      "id": "h040",
+      "category": "aggregation",
+      "question": "How many pH measurements fall between 7.0 and 9.0?",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": true,
+      "note": "KNOWN GAP: the aggregation plan has no value-range filter and always returns the global count/avg/min/max"
+    },
+    {
+      "id": "h041",
+      "category": "aggregation",
+      "question": "How many pH measurements were recorded in 2000?",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": true,
+      "note": "KNOWN GAP: the aggregation plan has no date filter and always returns the global count"
+    },
+    {
+      "id": "h042",
+      "category": "aggregation",
+      "question": "How many pH measurements were recorded in 2010?",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": true,
+      "note": "KNOWN GAP: the aggregation plan has no date filter and always returns the global count"
+    },
+    {
+      "id": "h043",
+      "category": "aggregation",
+      "question": "How many pH measurements were recorded in 2015?",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": true,
+      "note": "KNOWN GAP: the aggregation plan has no date filter and always returns the global count"
+    },
+    {
+      "id": "h044",
+      "category": "aggregation",
+      "question": "What is the average pH recorded in 2015?",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": true,
+      "note": "KNOWN GAP: no date filter in the aggregation plan"
+    },
+    {
+      "id": "h045",
+      "category": "comparison",
+      "question": "Compare the number of pH measurements above 8 versus below 6",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": true,
+      "note": "KNOWN GAP: comparison plan only groups by domain, cannot split by value"
+    },
+    {
+      "id": "h046",
+      "category": "comparison",
+      "question": "Compare the average pH in 2000 versus 2015",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": true,
+      "note": "KNOWN GAP: comparison plan only groups by domain, cannot split by year"
+    },
+    {
+      "id": "h047",
+      "category": "comparison",
+      "question": "Compare the number of deposit-station pairs within 10 km versus within 50 km",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": true,
+      "note": "KNOWN GAP: comparison plan has no spatial-threshold comparison mode"
+    },
+    {
+      "id": "h048",
+      "category": "comparison",
+      "question": "Compare the total number of mineral deposits versus water stations in the data",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": true,
+      "note": "KNOWN GAP: comparison plan returns one aggregate row, not a per-domain entity count"
+    },
+    {
+      "id": "h049",
+      "category": "cross_domain_filtering",
+      "question": "Which deposits within 5 km of a water station have pH below 6.1?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h050",
+      "category": "cross_domain_filtering",
+      "question": "Which deposits within 10 km of a water station have pH above 8.8?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h051",
+      "category": "cross_domain_filtering",
+      "question": "Which deposits within 2 km of a water station have pH below 6.3?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h052",
+      "category": "missing_attribute_robustness",
+      "question": "What is the temperature reading for the deposit Home of Bullion?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "minerals have no temperature attribute -- correct behavior is resolving the entity and reporting no measurement value, NOT fabricating a number"
+    },
+    {
+      "id": "h053",
+      "category": "missing_attribute_robustness",
+      "question": "What is the temperature reading for the deposit Goldfield?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "minerals have no temperature attribute -- correct behavior is resolving the entity and reporting no measurement value, NOT fabricating a number"
+    },
+    {
+      "id": "h054",
+      "category": "missing_attribute_robustness",
+      "question": "What is the temperature reading for the deposit Rio Claims?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "minerals have no temperature attribute -- correct behavior is resolving the entity and reporting no measurement value, NOT fabricating a number"
+    },
+    {
+      "id": "h055",
+      "category": "missing_attribute_robustness",
+      "question": "What is the temperature reading for the deposit Denn?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "minerals have no temperature attribute -- correct behavior is resolving the entity and reporting no measurement value, NOT fabricating a number"
+    },
+    {
+      "id": "h056",
+      "category": "missing_attribute_robustness",
+      "question": "What is the temperature reading for the deposit Creighton?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "minerals have no temperature attribute -- correct behavior is resolving the entity and reporting no measurement value, NOT fabricating a number"
+    },
+    {
+      "id": "h057",
+      "category": "missing_attribute_robustness",
+      "question": "What is the gold grade reported for the water station Washita River near Cordell, OK?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "water stations have no mineral-grade attribute"
+    },
+    {
+      "id": "h058",
+      "category": "missing_attribute_robustness",
+      "question": "What is the gold grade reported for the water station ST. MARYS RIVER NR ST. GEORGE, GA.?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "water stations have no mineral-grade attribute"
+    },
+    {
+      "id": "h059",
+      "category": "missing_attribute_robustness",
+      "question": "What is the gold grade reported for the water station BIG THOMPSON RIVER BELOW LOVELAND, CO.?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "water stations have no mineral-grade attribute"
+    },
+    {
+      "id": "h060",
+      "category": "spatial_naturalistic",
+      "question": "Find water stations less than 15 km from the deposit McArthur River",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "distance phrased without the literal 'within 15 km' pattern the parser expects; parser is expected to fall back to its 10km default here, a known, disclosed gap in extract_distance_km(), not newly introduced for this test"
+    },
+    {
+      "id": "h061",
+      "category": "spatial_naturalistic",
+      "question": "Which water stations are closer than 20 km to Ramah Gp Labrador?",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": false,
+      "note": "distance phrased without the literal 'within 20 km' pattern the parser expects; parser is expected to fall back to its 10km default here, a known, disclosed gap in extract_distance_km(), not newly introduced for this test"
+    },
+    {
+      "id": "h062",
+      "category": "spatial_naturalistic",
+      "question": "Show stations no more than 8 km away from McEwen (formerly Mount Edwards 360n)",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "distance phrased without the literal 'within 8 km' pattern the parser expects; parser is expected to fall back to its 10km default here, a known, disclosed gap in extract_distance_km(), not newly introduced for this test"
+    },
+    {
+      "id": "h063",
+      "category": "spatial_naturalistic",
+      "question": "List water stations within a 30 kilometre radius of Magmont",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "distance phrased without the literal 'within 30 km' pattern the parser expects; parser is expected to fall back to its 10km default here, a known, disclosed gap in extract_distance_km(), not newly introduced for this test"
+    },
+    {
+      "id": "h064",
+      "category": "spatial_naturalistic",
+      "question": "Find stations in the vicinity of Bedford Hill, say 12 km or so",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": false,
+      "note": "distance phrased without the literal 'within 12 km' pattern the parser expects; parser is expected to fall back to its 10km default here, a known, disclosed gap in extract_distance_km(), not newly introduced for this test"
+    },
+    {
+      "id": "h065",
+      "category": "cross_domain_filtering_naturalistic",
+      "question": "Which deposits within 10 km of a water station have pH at least 8.8?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "comparator phrase 'at least' is NOT in the parser's recognized comparator list -- expected to silently drop the filter"
+    },
+    {
+      "id": "h066",
+      "category": "cross_domain_filtering_naturalistic",
+      "question": "Which deposits within 5 km of a water station have pH no more than 6.1?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "comparator phrase 'no more than' is NOT in the parser's recognized comparator list -- expected to silently drop the filter"
+    },
+    {
+      "id": "h067",
+      "category": "cross_domain_filtering_naturalistic",
+      "question": "Which deposits within 15 km of a water station have pH exceeding 9.0?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "comparator phrase 'exceeding' is NOT in the parser's recognized comparator list -- expected to silently drop the filter"
+    },
+    {
+      "id": "h068",
+      "category": "cross_domain_filtering_naturalistic",
+      "question": "Which deposits within 20 km of a water station have pH surpassing 8.5?",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": false,
+      "note": "comparator phrase 'surpassing' is NOT in the parser's recognized comparator list -- expected to silently drop the filter"
+    },
+    {
+      "id": "h069",
+      "category": "cross_domain_filtering_naturalistic",
+      "question": "Which deposits within 8 km of a water station have pH under 6.3?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "comparator phrase 'under' IS in the parser's recognized word list (control case)"
+    },
+    {
+      "id": "h070",
+      "category": "aggregation_naturalistic",
+      "question": "What's the mean pH value across all stations?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h071",
+      "category": "aggregation_naturalistic",
+      "question": "Give me the tally of pH readings in the dataset",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "phrase 'tally' is not in AGGREGATION_WORDS -- correct behavior is either resolving to an aggregation anyway (graceful) or an explicit no-match/abstention, NOT silently returning an unrelated entity-lookup result; gold is None to test that the system does not fabricate a number here either"
+    },
+    {
+      "id": "h072",
+      "category": "aggregation_naturalistic",
+      "question": "What's the lowest pH ever recorded?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h073",
+      "category": "aggregation_naturalistic",
+      "question": "What's the highest pH on record?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h074",
+      "category": "aggregation_naturalistic",
+      "question": "Add up the total number of pH measurements",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h075",
+      "category": "aggregation_naturalistic",
+      "question": "On average, what is the pH reading?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h076",
+      "category": "aggregation_naturalistic",
+      "question": "How many readings do you have in total?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h077",
+      "category": "single_domain_naturalistic",
+      "question": "Could you tell me about the deposit Bannockburn?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "tests entity-term extraction against sentence wrappers/case variation around the same real name"
+    },
+    {
+      "id": "h078",
+      "category": "single_domain_naturalistic",
+      "question": "I'm looking for information on Brunswick Nb12 Cu-Zn-Pb, which is a mineral deposit.",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "tests entity-term extraction against sentence wrappers/case variation around the same real name"
+    },
+    {
+      "id": "h079",
+      "category": "single_domain_naturalistic",
+      "question": "please show me Morning Glory",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "tests entity-term extraction against sentence wrappers/case variation around the same real name"
+    },
+    {
+      "id": "h080",
+      "category": "single_domain_naturalistic",
+      "question": "Burns Basin Gold -- what deposit record do you have for it?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "tests entity-term extraction against sentence wrappers/case variation around the same real name"
+    },
+    {
+      "id": "h081",
+      "category": "single_domain_naturalistic",
+      "question": "Do you have any data on the deposit called Gruyere, located somewhere in the dataset?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "tests entity-term extraction against sentence wrappers/case variation around the same real name"
+    },
+    {
+      "id": "h082",
+      "category": "single_domain_naturalistic",
+      "question": "LAS CRUCES",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "tests entity-term extraction against sentence wrappers/case variation around the same real name"
+    },
+    {
+      "id": "h083",
+      "category": "single_domain_adversarial",
+      "question": "Show me the deposit named Cumbelrand",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "one-character-transposition typo of the real name 'Cumberland' -> 'Cumbelrand'; engine has no fuzzy/edit-distance matching, so this is expected to return an empty result (a false negative) rather than resolving to the intended entity -- a disclosed, found limitation, not fixed in this revision"
+    },
+    {
+      "id": "h084",
+      "category": "single_domain_adversarial",
+      "question": "Show me the deposit named Ealge",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": false,
+      "note": "one-character-transposition typo of the real name 'Eagle' -> 'Ealge'; engine has no fuzzy/edit-distance matching, so this is expected to return an empty result (a false negative) rather than resolving to the intended entity -- a disclosed, found limitation, not fixed in this revision"
+    },
+    {
+      "id": "h085",
+      "category": "single_domain_adversarial",
+      "question": "Show me the deposit named Keyemt",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": false,
+      "note": "one-character-transposition typo of the real name 'Keymet' -> 'Keyemt'; engine has no fuzzy/edit-distance matching, so this is expected to return an empty result (a false negative) rather than resolving to the intended entity -- a disclosed, found limitation, not fixed in this revision"
+    },
+    {
+      "id": "h086",
+      "category": "single_domain_adversarial",
+      "question": "Show me the deposit named Bronzewing  -Discovery",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "one-character-transposition typo of the real name 'Bronzewing - Discovery' -> 'Bronzewing  -Discovery'; engine has no fuzzy/edit-distance matching, so this is expected to return an empty result (a false negative) rather than resolving to the intended entity -- a disclosed, found limitation, not fixed in this revision"
+    },
+    {
+      "id": "h087",
+      "category": "single_domain_adversarial",
+      "question": "Show me the deposit named Ivahnoe",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": false,
+      "note": "one-character-transposition typo of the real name 'Ivanhoe' -> 'Ivahnoe'; engine has no fuzzy/edit-distance matching, so this is expected to return an empty result (a false negative) rather than resolving to the intended entity -- a disclosed, found limitation, not fixed in this revision"
+    },
+    {
+      "id": "h088",
+      "category": "compound_naturalistic",
+      "question": "What is the average pH across all stations, and also which stations are within 25 km of Aurukun?",
+      "exact": 0,
+      "score": 0.5,
+      "known_unsupported": false,
+      "note": "two-part compound question; engine routes to exactly one category/plan, so correctly answering only one part (and ideally noting the other was not addressed) is the best achievable outcome, not a full pass -- scored as partial credit, see scorer_v2.py"
+    },
+    {
+      "id": "h089",
+      "category": "compound_naturalistic",
+      "question": "How many water stations are there in total, and what is Ray Gulch's deposit record?",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": false,
+      "note": "two-part compound question mixing a global count with a named entity lookup"
+    },
+    {
+      "id": "h090",
+      "category": "missing_attribute_naturalistic",
+      "question": "What's the annual rainfall recorded at the deposit Harbour Lights?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "rainfall is not in the minerals schema OR the water schema -- fully out-of-scope attribute, not just cross-domain-swapped"
+    },
+    {
+      "id": "h091",
+      "category": "missing_attribute_naturalistic",
+      "question": "What's the annual rainfall recorded at the deposit Rawhide Denton?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "rainfall is not in the minerals schema OR the water schema -- fully out-of-scope attribute, not just cross-domain-swapped"
+    },
+    {
+      "id": "h092",
+      "category": "missing_attribute_naturalistic",
+      "question": "What's the annual rainfall recorded at the deposit Transvaal (Southern Cross)?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "rainfall is not in the minerals schema OR the water schema -- fully out-of-scope attribute, not just cross-domain-swapped"
+    },
+    {
+      "id": "h093",
+      "category": "missing_attribute_naturalistic",
+      "question": "What's the annual rainfall recorded at the deposit Yilgarn Star?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "rainfall is not in the minerals schema OR the water schema -- fully out-of-scope attribute, not just cross-domain-swapped"
+    },
+    {
+      "id": "h094",
+      "category": "missing_attribute_naturalistic",
+      "question": "Can you tell me the elevation of the station GOVERNORS SQ MALL DD AT PARK AV TALLAHASSEE,FLA?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "elevation is not recorded in the GRQA schema used here"
+    },
+    {
+      "id": "h095",
+      "category": "missing_attribute_naturalistic",
+      "question": "Can you tell me the elevation of the station TENNESSEE RIVER 602.3?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "elevation is not recorded in the GRQA schema used here"
+    },
+    {
+      "id": "h096",
+      "category": "missing_attribute_naturalistic",
+      "question": "Can you tell me the elevation of the station Nizerand \u00e0 Arnas?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "elevation is not recorded in the GRQA schema used here"
+    },
+    {
+      "id": "h097",
+      "category": "missing_attribute_naturalistic",
+      "question": "Can you tell me the elevation of the station SOUTH BRANCH RIVER RAISIN AT M-34 AT ADRIAN, MI?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": "elevation is not recorded in the GRQA schema used here"
+    },
+    {
+      "id": "h098",
+      "category": "single_domain",
+      "question": "Show me the deposit named Konuto",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h099",
+      "category": "single_domain",
+      "question": "Show me the deposit named Sidney",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h100",
+      "category": "single_domain",
+      "question": "Show me the deposit named Bushveld",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h101",
+      "category": "single_domain",
+      "question": "Show me the deposit named Nim 6",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h102",
+      "category": "single_domain",
+      "question": "Show me the deposit named Western Mines Cu-Zn Au",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h103",
+      "category": "single_domain",
+      "question": "Show me the deposit named Harvey Lake",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h104",
+      "category": "single_domain",
+      "question": "Show me the deposit named Sunrise",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h105",
+      "category": "single_domain",
+      "question": "Show me the deposit named Ernest Henry",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h106",
+      "category": "single_domain",
+      "question": "Show me the water station named ??, ???????????",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h107",
+      "category": "single_domain",
+      "question": "Show me the water station named JAPARATUBA",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h108",
+      "category": "single_domain",
+      "question": "Show me the water station named SILVER CREEK NEAR WATERLOO NY",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h109",
+      "category": "single_domain",
+      "question": "Show me the water station named SAMICA STESZEWSKA - WITOBEL",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h110",
+      "category": "single_domain",
+      "question": "Show me the water station named BIG DRY CK BL HYLAND CR AT WESTMINSTER, CO",
+      "exact": 0,
+      "score": 0.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h111",
+      "category": "single_domain",
+      "question": "Show me the water station named James River at Galena, MO",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h112",
+      "category": "single_domain",
+      "question": "Show me the water station named HENRYS FORK AT ST ANTHONY ID",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h113",
+      "category": "single_domain",
+      "question": "Show me the water station named TURKEY CREEK AT SCDOT MAINT YARD, N CHARLESTON, SC",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h114",
+      "category": "cross_domain",
+      "question": "How many mineral deposits are within 15 km of a water monitoring station?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h115",
+      "category": "cross_domain",
+      "question": "How many mineral deposits are within 20 km of a water monitoring station?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h116",
+      "category": "cross_domain",
+      "question": "How many mineral deposits are within 35 km of a water monitoring station?",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h117",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Suffield Cu-Zn",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h118",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Selbaie Cu-Zn",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h119",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Gold Bar",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h120",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Bluff",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h121",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Intrepide",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    },
+    {
+      "id": "h122",
+      "category": "spatial",
+      "question": "Find water stations within 50 km of the deposit Morenci",
+      "exact": 1,
+      "score": 1.0,
+      "known_unsupported": false,
+      "note": ""
+    }
+  ]
+}

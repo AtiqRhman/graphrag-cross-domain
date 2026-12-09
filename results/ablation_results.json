@@ -1,0 +1,122 @@
+{
+  "full_system": {
+    "single_domain": {
+      "n": 13,
+      "exact": 12
+    },
+    "cross_domain": {
+      "n": 8,
+      "exact": 8
+    },
+    "spatial": {
+      "n": 9,
+      "exact": 9
+    },
+    "multi_hop": {
+      "n": 4,
+      "exact": 4
+    },
+    "aggregation": {
+      "n": 4,
+      "exact": 4
+    },
+    "cross_domain_filtering": {
+      "n": 3,
+      "exact": 3
+    },
+    "missing_attribute_robustness": {
+      "n": 8,
+      "exact": 8
+    }
+  },
+  "no_classification": {
+    "single_domain": {
+      "n": 13,
+      "exact": 12
+    },
+    "cross_domain": {
+      "n": 8,
+      "exact": 0
+    },
+    "spatial": {
+      "n": 9,
+      "exact": 0
+    },
+    "multi_hop": {
+      "n": 4,
+      "exact": 0
+    },
+    "aggregation": {
+      "n": 4,
+      "exact": 0
+    },
+    "cross_domain_filtering": {
+      "n": 3,
+      "exact": 0
+    },
+    "missing_attribute_robustness": {
+      "n": 8,
+      "exact": 8
+    }
+  },
+  "no_spatial": {
+    "single_domain": {
+      "n": 13,
+      "exact": 12
+    },
+    "cross_domain": {
+      "n": 8,
+      "exact": 0
+    },
+    "spatial": {
+      "n": 9,
+      "exact": 0
+    },
+    "multi_hop": {
+      "n": 4,
+      "exact": 0
+    },
+    "aggregation": {
+      "n": 4,
+      "exact": 4
+    },
+    "cross_domain_filtering": {
+      "n": 3,
+      "exact": 0
+    },
+    "missing_attribute_robustness": {
+      "n": 8,
+      "exact": 8
+    }
+  },
+  "no_multi_hop": {
+    "single_domain": {
+      "n": 13,
+      "exact": 12
+    },
+    "cross_domain": {
+      "n": 8,
+      "exact": 8
+    },
+    "spatial": {
+      "n": 9,
+      "exact": 9
+    },
+    "multi_hop": {
+      "n": 4,
+      "exact": 0
+    },
+    "aggregation": {
+      "n": 4,
+      "exact": 4
+    },
+    "cross_domain_filtering": {
+      "n": 3,
+      "exact": 0
+    },
+    "missing_attribute_robustness": {
+      "n": 8,
+      "exact": 8
+    }
+  }
+}

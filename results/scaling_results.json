@@ -1,0 +1,32 @@
+[
+  {
+    "km": 5,
+    "pairs_in_mask": 1032,
+    "latency_ms": 671.4105510000081
+  },
+  {
+    "km": 10,
+    "pairs_in_mask": 2719,
+    "latency_ms": 615.2148339999712
+  },
+  {
+    "km": 25,
+    "pairs_in_mask": 12201,
+    "latency_ms": 657.367486999874
+  },
+  {
+    "km": 50,
+    "pairs_in_mask": 40411,
+    "latency_ms": 838.9826449999873
+  },
+  {
+    "km": 75,
+    "pairs_in_mask": 82859,
+    "latency_ms": 1047.7151150000736
+  },
+  {
+    "km": 100,
+    "pairs_in_mask": 137143,
+    "latency_ms": 1485.8533050000915
+  }
+]

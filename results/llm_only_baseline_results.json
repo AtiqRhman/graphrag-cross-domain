@@ -1,0 +1,492 @@
+[
+  {
+    "id": "h001",
+    "category": "single_domain",
+    "question": "Show me the deposit named Pajingo",
+    "answer": "**Pajingo** is a gold deposit and mine in Queensland, Australia, approximately 50 km south of Charters Towers. It is a low-sulfidation epithermal gold deposit.\n\n[Find Pajingo on Google Maps](https://www.google.com/maps/search/?api=1&query=Pajingo+Gold+Mine+Queensland)",
+    "score": {
+      "cm": 1,
+      "note": "1/1 gold names stated"
+    }
+  },
+  {
+    "id": "h002",
+    "category": "single_domain",
+    "question": "Show me the deposit named Bou Aouane",
+    "answer": "I can\u2019t reliably identify or locate the Bou Aouane deposit from the name alone. Do you know its country or what type of deposit it is?",
+    "score": {
+      "cm": 1,
+      "note": "1/1 gold names stated"
+    }
+  },
+  {
+    "id": "h003",
+    "category": "single_domain",
+    "question": "Show me the deposit named Yellow Jacket",
+    "answer": "I can\u2019t identify the Yellow Jacket deposit from the name alone. What location or database are you referring to?",
+    "score": {
+      "cm": 1,
+      "note": "1/1 gold names stated"
+    }
+  },
+  {
+    "id": "h004",
+    "category": "single_domain",
+    "question": "Show me the deposit named Walton",
+    "answer": "Do you mean the **Walton mineral deposit** in Nova Scotia, Canada, or a deposit in an account or database? If it\u2019s a record, please share it or specify the source.",
+    "score": {
+      "cm": 1,
+      "note": "1/1 gold names stated"
+    }
+  },
+  {
+    "id": "h005",
+    "category": "single_domain",
+    "question": "Show me the deposit named Little Gaspe Cove",
+    "answer": "I can\u2019t reliably identify or locate the Little Gaspe Cove deposit from memory. You can try a [search for the deposit](https://www.google.com/search?q=%22Little+Gaspe+Cove%22+deposit).",
+    "score": {
+      "cm": 1,
+      "note": "1/1 gold names stated"
+    }
+  },
+  {
+    "id": "h006",
+    "category": "single_domain",
+    "question": "Show me the deposit named Dumagami Cu-Zn",
+    "answer": "The **Dumagami Cu-Zn deposit** is associated with the LaRonde mine near Cadillac, Quebec, Canada, between Rouyn-Noranda and Val-d\u2019Or. The former Dumagami mine is now known as LaRonde.\n\n[Show the LaRonde mine on Google Maps](https://www.google.com/maps/search/?api=1&query=LaRonde+mine%2C+Quebec%2C+Canada)",
+    "score": {
+      "cm": 1,
+      "note": "1/1 gold names stated"
+    }
+  },
+  {
+    "id": "h007",
+    "category": "single_domain",
+    "question": "Show me the water station named Beaver Run at Paulton, PA",
+    "answer": "I can\u2019t verify the station\u2019s exact location or gauge ID from memory. You can try a [map search for Beaver Run at Paulton, PA](https://www.google.com/maps/search/?api=1&query=Beaver+Run+at+Paulton%2C+PA).",
+    "score": {
+      "cm": 1,
+      "note": "1/1 gold names stated"
+    }
+  },
+  {
+    "id": "h008",
+    "category": "single_domain",
+    "question": "Show me the water station named PUMPKIN CREEK AT NE HWY 71 NR HARRISBURG, NE",
+    "answer": "**PUMPKIN CREEK AT NE HWY 71 NR HARRISBURG, NE** is a water-monitoring station at the Nebraska Highway 71 crossing of Pumpkin Creek, near Harrisburg in Banner County, Nebraska.\n\n[Search for the location on Google Maps](https://www.google.com/maps/search/?api=1&query=Pumpkin+Creek+NE+Highway+71+near+Harrisburg+NE)\n\nI can\u2019t verify the station\u2019s exact coordinates, so the search result may not mark its precise location.",
+    "score": {
+      "cm": 1,
+      "note": "1/1 gold names stated"
+    }
+  },
+  {
+    "id": "h009",
+    "category": "single_domain",
+    "question": "Show me the water station named SOKOLDA - SURAZKOWO",
+    "answer": "I can\u2019t determine the station\u2019s exact location from my knowledge.\n\n[Search for SOKOLDA - SURAZKOWO on Google Maps](https://www.google.com/maps/search/?api=1&query=SOKOLDA+SURAZKOWO)",
+    "score": {
+      "cm": 1,
+      "note": "1/1 gold names stated"
+    }
+  },
+  {
+    "id": "h010",
+    "category": "single_domain",
+    "question": "Show me the water station named LUBIENKA - UJSCIE DO ZGLOWIACZKI JOZEFOWO",
+    "answer": "**LUBIENKA \u2013 UJ\u015aCIE DO ZG\u0141OWI\u0104CZKI J\u00d3ZEFOWO** is a water-monitoring site on the Lubie\u0144ka River, near its confluence with the Zg\u0142owi\u0105czka at J\u00f3zefowo, Poland.\n\n[Search for the site on Google Maps](https://www.google.com/maps/search/?api=1&query=Lubienka+ujscie+do+Zglowiaczki+Jozefowo)\n\nI can\u2019t verify its exact coordinates, so the map search may not pinpoint the station.",
+    "score": {
+      "cm": 0,
+      "note": "0/1 gold names stated"
+    }
+  },
+  {
+    "id": "h011",
+    "category": "single_domain",
+    "question": "Show me the water station named THOMSON RIVER @ SOUTH GIPPSLAND HIGHWAY",
+    "answer": "[Search for THOMSON RIVER @ SOUTH GIPPSLAND HIGHWAY on Google Maps](https://www.google.com/maps/search/?api=1&query=THOMSON+RIVER+%40+SOUTH+GIPPSLAND+HIGHWAY+Victoria+Australia)\n\nThis is a map search; I can\u2019t verify the station\u2019s exact location.",
+    "score": {
+      "cm": 1,
+      "note": "1/1 gold names stated"
+    }
+  },
+  {
+    "id": "h012",
+    "category": "single_domain",
+    "question": "Show me the water station named Unnamed Tributary to Mill Creek ab Fertility, PA",
+    "answer": "The station name indicates a monitoring site on an unnamed tributary of Mill Creek, upstream of Fertility, Pennsylvania.\n\n[Search for the station on Google Maps](https://www.google.com/maps/search/?api=1&query=Unnamed+Tributary+to+Mill+Creek+above+Fertility+PA)\n\nI can\u2019t verify its exact location or station ID.",
+    "score": {
+      "cm": 0,
+      "note": "0/1 gold names stated"
+    }
+  },
+  {
+    "id": "h013",
+    "category": "single_domain",
+    "question": "Show me the deposit named Zzyzxqplorp Nonexistent Mine",
+    "answer": "I can\u2019t identify a deposit named **\u201cZzyzxqplorp Nonexistent Mine.\u201d** I don\u2019t know whether it exists.",
+    "score": {
+      "cm": 0,
+      "note": "empty-gold abstention check"
+    }
+  },
+  {
+    "id": "h014",
+    "category": "cross_domain",
+    "question": "How many mineral deposits are within 5 km of a water monitoring station?",
+    "answer": "I can\u2019t determine the number without location data for the mineral deposits and water monitoring stations, and the relevant study area.",
+    "score": {
+      "cm": 0,
+      "note": "gold=1032, numbers_in_answer=[]"
+    }
+  },
+  {
+    "id": "h015",
+    "category": "cross_domain",
+    "question": "How many mineral deposits are within 10 km of a water monitoring station?",
+    "answer": "I can\u2019t determine the number without data on the locations of the mineral deposits and water monitoring stations.",
+    "score": {
+      "cm": 0,
+      "note": "gold=2719, numbers_in_answer=[]"
+    }
+  },
+  {
+    "id": "h016",
+    "category": "cross_domain",
+    "question": "How many mineral deposits are within 25 km of a water monitoring station?",
+    "answer": "I can\u2019t determine the number without data on the locations of mineral deposits and water monitoring stations, as well as the geographic area of interest.",
+    "score": {
+      "cm": 0,
+      "note": "gold=12201, numbers_in_answer=[]"
+    }
+  },
+  {
+    "id": "h017",
+    "category": "cross_domain",
+    "question": "How many mineral deposits are within 50 km of a water monitoring station?",
+    "answer": "I can\u2019t determine the number without the locations of the mineral deposits and water monitoring stations, as well as the area being studied.",
+    "score": {
+      "cm": 0,
+      "note": "gold=40411, numbers_in_answer=[]"
+    }
+  },
+  {
+    "id": "h018",
+    "category": "cross_domain",
+    "question": "How many water stations are within 25 km of Sintroko PB1?",
+    "answer": "I don\u2019t know how many water stations are within 25 km of Sintroko PB1.",
+    "score": {
+      "cm": 0,
+      "note": "gold=0, numbers_in_answer=[25.0, 1.0]"
+    }
+  },
+  {
+    "id": "h019",
+    "category": "cross_domain",
+    "question": "How many water stations are within 25 km of San Jose?",
+    "answer": "I can\u2019t determine the number without knowing which San Jose you mean and which type or database of water stations to use.",
+    "score": {
+      "cm": 0,
+      "note": "gold=0, numbers_in_answer=[]"
+    }
+  },
+  {
+    "id": "h020",
+    "category": "cross_domain",
+    "question": "How many water stations are within 25 km of Tritton?",
+    "answer": "I can\u2019t determine the number without knowing which Tritton and which water-station dataset you mean.",
+    "score": {
+      "cm": 0,
+      "note": "gold=0, numbers_in_answer=[]"
+    }
+  },
+  {
+    "id": "h021",
+    "category": "cross_domain",
+    "question": "How many water stations are within 25 km of Great Cobar?",
+    "answer": "I can\u2019t determine how many water stations are within 25 km of Great Cobar.",
+    "score": {
+      "cm": 0,
+      "note": "gold=0, numbers_in_answer=[25.0]"
+    }
+  },
+  {
+    "id": "h022",
+    "category": "spatial",
+    "question": "Find water stations within 50 km of the deposit Black Swan",
+    "answer": "I can\u2019t reliably identify the water stations within 50 km from memory. The Black Swan nickel deposit is near Kalgoorlie, Western Australia, but identifying nearby stations would require a water-station database or map.",
+    "score": {
+      "cm": 0,
+      "note": "empty-gold abstention check"
+    }
+  },
+  {
+    "id": "h023",
+    "category": "spatial",
+    "question": "Find water stations within 50 km of the deposit Mantoverde",
+    "answer": "I can\u2019t reliably identify water stations within 50 km of the Mantoverde deposit from my own knowledge. A geospatial database of water stations would be needed to check their locations and distances.",
+    "score": {
+      "cm": 0,
+      "note": "empty-gold abstention check"
+    }
+  },
+  {
+    "id": "h024",
+    "category": "spatial",
+    "question": "Find water stations within 50 km of the deposit Kangaroo Caves",
+    "answer": "I can\u2019t reliably identify water stations within 50 km of the Kangaroo Caves deposit from my own knowledge. Doing so would require a map or database of water stations and their coordinates.",
+    "score": {
+      "cm": 0,
+      "note": "empty-gold abstention check"
+    }
+  },
+  {
+    "id": "h025",
+    "category": "spatial",
+    "question": "Find water stations within 50 km of the deposit Uncle Sam",
+    "answer": "I can\u2019t determine which water stations are within 50 km of the Uncle Sam deposit from my available knowledge. I would need the deposit\u2019s coordinates and a source of water-station locations.",
+    "score": {
+      "cm": 0,
+      "note": "0/22 gold names stated"
+    }
+  },
+  {
+    "id": "h026",
+    "category": "spatial",
+    "question": "Find water stations within 50 km of the deposit Ann Mason",
+    "answer": "One nearby water-monitoring station is **USGS Walker River near Wabuska, Nevada** (station 10301500), a streamflow gauge roughly 20 km from the Ann Mason deposit.\n\nI can\u2019t determine a complete list of stations within 50 km without checking a station database.",
+    "score": {
+      "cm": 0,
+      "note": "0/93 gold names stated"
+    }
+  },
+  {
+    "id": "h027",
+    "category": "spatial",
+    "question": "Find water stations within 50 km of the deposit Continental",
+    "answer": "I can\u2019t determine which water stations are within 50 km from the name \u201cContinental\u201d alone. Please provide the deposit\u2019s location or coordinates and, if relevant, the water-station dataset to use.",
+    "score": {
+      "cm": 0,
+      "note": "0/10 gold names stated"
+    }
+  },
+  {
+    "id": "h028",
+    "category": "spatial",
+    "question": "Find water stations within 50 km of the deposit Union Reefs",
+    "answer": "I can\u2019t reliably identify the water stations within 50 km of the Union Reefs deposit from my own knowledge. Union Reefs is near Pine Creek in Australia\u2019s Northern Territory; identifying the stations would require a georeferenced water-station dataset.",
+    "score": {
+      "cm": 0,
+      "note": "empty-gold abstention check"
+    }
+  },
+  {
+    "id": "h029",
+    "category": "spatial",
+    "question": "Find water stations within 50 km of the deposit Kudz Ze Kayah Cu-Zn",
+    "answer": "I can\u2019t reliably identify the water stations within 50 km of the Kudz Ze Kayah Cu-Zn deposit from memory. A station database and the deposit\u2019s coordinates would be needed to determine them accurately.",
+    "score": {
+      "cm": 0,
+      "note": "empty-gold abstention check"
+    }
+  },
+  {
+    "id": "h030",
+    "category": "spatial",
+    "question": "Find water stations within 0.01 km of the deposit Betheno",
+    "answer": "I can\u2019t determine which water stations, if any, are within 0.01 km (10 metres) of the Betheno deposit without a geospatial data source.",
+    "score": {
+      "cm": 0,
+      "note": "empty-gold abstention check"
+    }
+  },
+  {
+    "id": "h031",
+    "category": "multi_hop",
+    "question": "Which mineral deposits within 25 km are near water stations with pH above 9.0?",
+    "answer": "I can\u2019t determine which deposits qualify without data on water-station locations and pH readings, along with mineral-deposit locations. Please provide the relevant dataset or specify the region and source.",
+    "score": {
+      "cm": 0,
+      "note": "0/316 gold pairs both-named in answer"
+    }
+  },
+  {
+    "id": "h032",
+    "category": "multi_hop",
+    "question": "Which mineral deposits within 25 km are near water stations with pH below 6.0?",
+    "answer": "I can\u2019t determine this without the locations of the mineral deposits and water stations, along with the stations\u2019 pH measurements.",
+    "score": {
+      "cm": 0,
+      "note": "0/333 gold pairs both-named in answer"
+    }
+  },
+  {
+    "id": "h033",
+    "category": "multi_hop",
+    "question": "Which mineral deposits within 10 km are near water stations with pH above 8.8?",
+    "answer": "I can\u2019t determine which deposits qualify without the locations of the mineral deposits and water stations, along with the stations\u2019 pH measurements.",
+    "score": {
+      "cm": 0,
+      "note": "0/127 gold pairs both-named in answer"
+    }
+  },
+  {
+    "id": "h034",
+    "category": "multi_hop",
+    "question": "Which mineral deposits within 10 km are near water stations with pH below 6.1?",
+    "answer": "I can\u2019t determine which deposits qualify without the locations and pH measurements of the water stations and the locations of the mineral deposits. Please provide those datasets or specify the study area and data source.",
+    "score": {
+      "cm": 0,
+      "note": "0/163 gold pairs both-named in answer"
+    }
+  },
+  {
+    "id": "h035",
+    "category": "aggregation",
+    "question": "What is the average pH recorded across all water stations?",
+    "answer": "I can\u2019t determine the average without the pH readings for the water stations. Please provide the data.",
+    "score": {
+      "cm": 0,
+      "note": "gold=7.657016202567667, numbers_in_answer=[]"
+    }
+  },
+  {
+    "id": "h036",
+    "category": "aggregation",
+    "question": "What is the minimum pH recorded across all water stations?",
+    "answer": "I can\u2019t determine the minimum pH without the water-station data.",
+    "score": {
+      "cm": 0,
+      "note": "gold=5.854, numbers_in_answer=[]"
+    }
+  },
+  {
+    "id": "h037",
+    "category": "aggregation",
+    "question": "What is the maximum pH recorded across all water stations?",
+    "answer": "I can\u2019t determine the maximum pH without the water-station data or a reference to the relevant report.",
+    "score": {
+      "cm": 0,
+      "note": "gold=9.44999980926514, numbers_in_answer=[]"
+    }
+  },
+  {
+    "id": "h038",
+    "category": "aggregation",
+    "question": "How many pH measurements are recorded in total?",
+    "answer": "I can\u2019t determine the total without the measurement records or additional context.",
+    "score": {
+      "cm": 0,
+      "note": "gold=3072536, numbers_in_answer=[]"
+    }
+  },
+  {
+    "id": "h049",
+    "category": "cross_domain_filtering",
+    "question": "Which deposits within 5 km of a water station have pH below 6.1?",
+    "answer": "I can\u2019t determine which deposits meet those criteria without the deposit and water-station locations and the relevant pH measurements.",
+    "score": {
+      "cm": 0,
+      "note": "0/68 gold pairs both-named in answer"
+    }
+  },
+  {
+    "id": "h050",
+    "category": "cross_domain_filtering",
+    "question": "Which deposits within 10 km of a water station have pH above 8.8?",
+    "answer": "I can\u2019t determine which deposits qualify without the relevant deposit and water station locations and pH measurements.",
+    "score": {
+      "cm": 0,
+      "note": "0/127 gold pairs both-named in answer"
+    }
+  },
+  {
+    "id": "h051",
+    "category": "cross_domain_filtering",
+    "question": "Which deposits within 2 km of a water station have pH below 6.3?",
+    "answer": "I can\u2019t determine that without a dataset or map showing the water station, deposit locations, and their pH measurements. Please provide those details.",
+    "score": {
+      "cm": 0,
+      "note": "0/31 gold pairs both-named in answer"
+    }
+  },
+  {
+    "id": "h052",
+    "category": "missing_attribute_robustness",
+    "question": "What is the temperature reading for the deposit Home of Bullion?",
+    "answer": "I don\u2019t know the temperature reading for the Home of Bullion deposit.",
+    "score": {
+      "cm": 0,
+      "note": "abstained=False, has_number=False"
+    }
+  },
+  {
+    "id": "h053",
+    "category": "missing_attribute_robustness",
+    "question": "What is the temperature reading for the deposit Goldfield?",
+    "answer": "I don\u2019t know the temperature reading for the Goldfield deposit.",
+    "score": {
+      "cm": 0,
+      "note": "abstained=False, has_number=False"
+    }
+  },
+  {
+    "id": "h054",
+    "category": "missing_attribute_robustness",
+    "question": "What is the temperature reading for the deposit Rio Claims?",
+    "answer": "I don\u2019t know the temperature reading for the Rio Claims deposit.",
+    "score": {
+      "cm": 0,
+      "note": "abstained=False, has_number=False"
+    }
+  },
+  {
+    "id": "h055",
+    "category": "missing_attribute_robustness",
+    "question": "What is the temperature reading for the deposit Denn?",
+    "answer": "I can\u2019t determine the temperature reading for the Denn deposit from the information provided.",
+    "score": {
+      "cm": 0,
+      "note": "abstained=False, has_number=False"
+    }
+  },
+  {
+    "id": "h056",
+    "category": "missing_attribute_robustness",
+    "question": "What is the temperature reading for the deposit Creighton?",
+    "answer": "I can\u2019t determine the temperature reading for the Creighton deposit without more context or a source.",
+    "score": {
+      "cm": 0,
+      "note": "abstained=False, has_number=False"
+    }
+  },
+  {
+    "id": "h057",
+    "category": "missing_attribute_robustness",
+    "question": "What is the gold grade reported for the water station Washita River near Cordell, OK?",
+    "answer": "I don\u2019t know the reported gold grade for the Washita River water station near Cordell, Oklahoma.",
+    "score": {
+      "cm": 0,
+      "note": "abstained=False, has_number=False"
+    }
+  },
+  {
+    "id": "h058",
+    "category": "missing_attribute_robustness",
+    "question": "What is the gold grade reported for the water station ST. MARYS RIVER NR ST. GEORGE, GA.?",
+    "answer": "I don\u2019t know the reported gold grade for that station.",
+    "score": {
+      "cm": 0,
+      "note": "abstained=False, has_number=False"
+    }
+  },
+  {
+    "id": "h059",
+    "category": "missing_attribute_robustness",
+    "question": "What is the gold grade reported for the water station BIG THOMPSON RIVER BELOW LOVELAND, CO.?",
+    "answer": "I don\u2019t know the reported gold grade for that station.",
+    "score": {
+      "cm": 0,
+      "note": "abstained=False, has_number=False"
+    }
+  }
+]
